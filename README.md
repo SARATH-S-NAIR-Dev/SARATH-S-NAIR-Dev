@@ -1,10 +1,11 @@
-- 👋 Hi, I’m Sarath S Nair
-- 👀 I’m interested in Development Of different applications using diffrent technologies.
-- 🌱 I’m currently learning Flutter
-- 💞️ I’m looking to collaborate on ...
-- 📫  reach me @ -> sarathsnairm@outlook.com
+# Sarath S Nair
 
-<!---
-brocky-johnz/brocky-johnz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m building my software development portfolio through hands-on projects.
+
+### Areas I’m exploring
+- **Mobile:** Flutter
+- **Web and backend:** Django, Java web development
+
+I’m refreshing this profile to showcase selected projects with clear documentation and demos.
+
+Based in Kerala, India.
